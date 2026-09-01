@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Anirudh Mittal",
+    "first": "Anirudh",
+    "company": "Faff",
+    "email": "hello@faffit.com",
+    "source": "bangalore_csv",
+    "founders_raw": "Anirudh Mittal; Het Patel"
+  },
+  {
+    "name": "Ritam Rana",
+    "first": "Ritam",
+    "company": "Knowlify",
+    "email": "hello@knowlify.com",
+    "source": "bangalore_csv",
+    "founders_raw": "Ritam Rana; Jonathan Maynard; Arjun Talati; Ritvik Varada"
+  },
+  {
+    "name": "Siddharth Jadhav",
+    "first": "Siddharth",
+    "company": "Polybee",
+    "email": "hello@polybee.co",
+    "source": "bangalore_csv",
+    "founders_raw": "Siddharth Jadhav"
+  },
+  {
+    "name": "Rashi Garg",
+    "first": "Rashi",
+    "company": "Ambak",
+    "email": "hello@ambak.co",
+    "source": "bangalore_csv",
+    "founders_raw": "Rashi Garg"
+  }
+]
